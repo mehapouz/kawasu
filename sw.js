@@ -1,6 +1,6 @@
 /* かわす。 — offline support.
    When you publish an update, change VERSION (e.g. v2) so phones pick up the new files. */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = 'kawasu-shell-' + VERSION;
 const FONTS = 'kawasu-fonts';
 const FILES = [
